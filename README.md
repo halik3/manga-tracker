@@ -223,12 +223,6 @@ per function · Neon Free 0.5 GB, scale-to-zero (query pertama setelah idle
 
 ---
 
-## Lisensi
-
-MIT.
-
----
-
 **Dibangun dengan bantuan AI sebagai pasangan pemrograman**, tapi setiap
 keputusan teknis di atas dipahami dan diverifikasi via testing manual di
 lokal dan produksi.
